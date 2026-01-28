@@ -1,0 +1,40 @@
+# H-STGAT Project Configuration
+
+project_name: "ME_SmartGrid_Research"
+
+# Grid Simulation Parameters
+grid:
+  case: "case118"
+  n_steps_normal: 100
+  n_faults_per_type: 20
+  fault_types: ["line_to_ground", "three_phase"]
+
+# Satellite Data Parameters
+satellite:
+  bbox_california: [36.0, 38.0, -121.0, -119.0]
+  resolution: [128, 128]
+  bands: 5 # Red, Green, Blue, NIR, SWIR
+
+# Model Hyperparameters
+model:
+  bus_in_dim: 4 # V, Theta, P, Q
+  sat_embed_dim: 512
+  hidden_dim: 128
+  num_heads: 4
+  dropout: 0.1
+  learning_rate: 0.001
+  batch_size: 16
+  epochs: 50
+
+# Alert System
+alert:
+  threshold: 0.85
+  persistence: 3
+
+# Paths
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  models: "models"
+  results: "results"
+  figures: "results/figures"

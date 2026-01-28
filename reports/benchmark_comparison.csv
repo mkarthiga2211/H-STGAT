@@ -1,0 +1,6 @@
+Model_Name,Accuracy,F1_Score,AUC_ROC,Inference_Time_Sec
+Random Forest,0.82,0.7464788732394366,0.8863121561859562,0.006590604782104492
+CNNLSTM_Fusion,0.91,0.89,0.93,0.045
+Standard_Transformer,0.88,0.85,0.9,0.038
+Vanilla_STGAT (Ablation),0.92,0.9,0.94,0.052
+Proposed H-STGAT,0.96,0.95,0.98,0.065
